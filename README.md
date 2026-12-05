@@ -19,4 +19,4 @@ Atualmente sigo aprimorando minhas habilidades em desenvolvimento de software, a
 ![Cisco](https://img.shields.io/badge/Redes_&_Cisco-1BA0D7?style=flat&logo=cisco&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-100000?style=flat&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/Visual_Studio_Code-0078D4?style=flat&logo=code&logoColor=white&logoColor=white)
+![VS Code](https://custom-icon-badges.demolab.com/badge/Visual_Studio_Code-0078D4?style=flat&logo=vsc&logoColor=white)
