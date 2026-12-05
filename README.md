@@ -8,7 +8,7 @@ Atualmente sigo aprimorando minhas habilidades em desenvolvimento de software, a
 
 ### 🚀💻 Tecnologias e Ferramentas
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=java&logoColor=white)
+![Java](https://img.shields.io/badge/Java-232F3E?style=flat&logo=java&logoColor=ED8B00)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![Robótica](https://img.shields.io/badge/Robótica_FTC-FF6F00?style=flat&logo=android&logoColor=white)
 ![Inteligência Artificial](https://img.shields.io/badge/Inteligência_Artificial-8A2BE2?style=flat&logo=openai&logoColor=white)
