@@ -4,9 +4,9 @@ Desenvolvedor em formação e Técnico em Redes de Computadores pelo **SESI/SENA
 
 Atualmente sigo aprimorando minhas habilidades em desenvolvimento de software, automação e redes, buscando minha primeira oportunidade na área de TI.
 
-[![Gmail](https://shields.io)](mailto:mikaelrodriguesnavarros2@gmail.com)
+[![Gmail](https://img.shields.io/badge/Enviar_Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:mikaelrodriguesnavarros2@gmail.com)
 
-### 🚀💻 Tecnologias e FerramentasS
+### 🚀💻 Tecnologias e Ferramentas
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=coffeescript&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
