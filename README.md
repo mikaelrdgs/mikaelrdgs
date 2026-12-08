@@ -15,7 +15,7 @@ Atualmente sigo aprimorando minhas habilidades em desenvolvimento de software, a
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat&logo=n8n&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-07405E?style=flat&logo=sqlite&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
 ![Cisco](https://img.shields.io/badge/Redes_&_Cisco-1BA0D7?style=flat&logo=cisco&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-100000?style=flat&logo=github&logoColor=white)
 ![VS Code](https://custom-icon-badges.demolab.com/badge/Visual_Studio_Code-0078D4?style=flat&logo=vsc&logoColor=white)
