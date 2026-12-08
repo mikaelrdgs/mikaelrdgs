@@ -4,21 +4,18 @@ Desenvolvedor em formação e Técnico em Redes de Computadores pelo **SESI/SENA
 
 Atualmente sigo aprimorando minhas habilidades em desenvolvimento de software, automação e redes, buscando minha primeira oportunidade na área de TI.
 
-<a href="https://google.com" target="_blank">
-  <img src="https://shields.io" alt="Gmail" />
-</a>
+[![Gmail](https://shields.io)](mailto:mikaelrodriguesnavarros2@gmail.com)
 
-### 🚀💻 Tecnologias e Ferramentas
+### 🚀💻 Tecnologias e FerramentasS
 
-![Java](https://shields.io)
-![Python](https://shields.io)
-![Robótica](https://shields.io)
-![Inteligência Artificial](https://shields.io)
-![n8n](https://shields.io)
-![HTML5](https://shields.io)
-![PostgreSQL](https://shields.io)
-![SQLite](https://shields.io)
-![Cisco](https://shields.io)
-![Git](https://shields.io)
-![GitHub](https://shields.io)
-![VS Code](https://demolab.com)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=coffeescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![Robótica](https://img.shields.io/badge/Robótica_FTC-FF6F00?style=flat&logo=android&logoColor=white)
+![Inteligência Artificial](https://img.shields.io/badge/Inteligência_Artificial-8A2BE2?style=flat&logo=probot&logoColor=white)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat&logo=n8n&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-07405E?style=flat&logo=sqlite&logoColor=white)
+![Cisco](https://img.shields.io/badge/Redes_&_Cisco-1BA0D7?style=flat&logo=cisco&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-100000?style=flat&logo=github&logoColor=white)
+![VS Code](https://custom-icon-badges.demolab.com/badge/Visual_Studio_Code-0078D4?style=flat&logo=vsc&logoColor=white)
