@@ -9,7 +9,6 @@ Tenho conhecimentos em **Java e Python**, desenvolvimento de automações com In
 
 Minha experiência também envolve desenvolvimento de projetos práticos, programação de sistemas embarcados, testes e resolução de problemas, sempre buscando transformar conhecimento técnico em soluções reais.
 
----
 
 ## Tecnologias
 
