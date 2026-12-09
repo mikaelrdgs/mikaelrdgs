@@ -20,7 +20,7 @@ Minha experiência também envolve desenvolvimento de projetos práticos, progra
 ### Back-end, automação e dados
 <p>
   <img src="https://skillicons.dev/icons?i=sqlite,postgres" />
-  <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/n8n.png" />
+  <img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/n8n.png" alt="n8n" width="40" />
 </p>
 
 ### Ferramentas e infraestrutura
