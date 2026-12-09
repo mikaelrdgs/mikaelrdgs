@@ -31,7 +31,7 @@ Minha experiência também envolve desenvolvimento de projetos práticos, progra
   <img src="https://cdn.simpleicons.org/wireshark/1679A7" height="40" alt="Wireshark" />
 </p>
 
----
+
 
 ## Contato
 
