@@ -35,6 +35,7 @@ Minha experiência também envolve desenvolvimento de projetos práticos, progra
 
 ## Contato
 
+
 - **LinkedIn:** [linkedin.com/in/mikaelnavarros](https://www.linkedin.com/in/mikaelnavarros)
 - **E-mail:** [mikaelrodriguesnavarros2@gmail.com](mailto:mikaelrodriguesnavarros2@gmail.com)
 
