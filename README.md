@@ -13,27 +13,23 @@ Minha experiência também envolve desenvolvimento de projetos práticos, progra
 
 ## Tecnologias
 
-### Desenvolvimento
+### Front-end
 <p>
-  <img src="https://skillicons.dev/icons?i=java,python,html,css" />
+  <img src="https://skillicons.dev/icons?i=html,css" />
 </p>
 
-### Banco de Dados
+### Back-end, automação e dados
 <p>
-  <img src="https://skillicons.dev/icons?i=postgres,sqlite" />
-</p>
-
-### Automação e Inteligência Artificial
-<p>
+  <img src="https://skillicons.dev/icons?i=java,python,postgres,sqlite" />
   <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" />
-  <img src="https://img.shields.io/badge/Intelig%C3%AAncia%20Artificial-6C47C7?style=for-the-badge&logo=openai&logoColor=white" />
 </p>
 
-### Robótica e Ferramentas
+### Ferramentas
 <p>
-  <img src="https://img.shields.io/badge/Rob%C3%B3tica-FTC-orange?style=for-the-badge" />
   <img src="https://skillicons.dev/icons?i=vscode,git,github" />
-</p> 
+</p>
+
+---
 
 ## Contato
 
