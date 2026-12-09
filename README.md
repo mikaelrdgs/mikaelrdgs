@@ -15,12 +15,17 @@ Minha experiência também envolve desenvolvimento de projetos práticos, progra
 
 ### Desenvolvimento
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css" />
+  <img src="https://skillicons.dev/icons?i=html,java,python" />
 </p>
 
 ### Back-end, automação e dados
 <p>
-  <img src="https://skillicons.dev/icons?i=java,python,postgres,sqlite,n8n" />
+  <img src="https://skillicons.dev/icons?i=sqlite,postgres" />
+</p>
+
+### Ferramentas e infraestrutura
+<p>
+  <img src="https://skillicons.dev/icons?i=cisco,github,vscode" />
 </p>
 
 ---
