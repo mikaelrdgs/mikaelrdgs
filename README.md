@@ -6,7 +6,7 @@ Atualmente sigo aprimorando minhas habilidades em desenvolvimento de software, a
 
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=flat&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&fs=1&to=mikaelrodriguesnavarros2%40gmail.com)
 
-### 🚀💻 Tecnologias e Ferramentas
+### Tecnologias
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=coffeescript&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
