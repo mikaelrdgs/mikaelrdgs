@@ -13,20 +13,14 @@ Minha experiência também envolve desenvolvimento de projetos práticos, progra
 
 ## Tecnologias
 
-### Front-end
+### Desenvolvimento
 <p>
   <img src="https://skillicons.dev/icons?i=html,css" />
 </p>
 
 ### Back-end, automação e dados
 <p>
-  <img src="https://skillicons.dev/icons?i=java,python,postgres,sqlite" />
-  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" />
-</p>
-
-### Ferramentas
-<p>
-  <img src="https://skillicons.dev/icons?i=vscode,git,github" />
+  <img src="https://skillicons.dev/icons?i=java,python,postgres,sqlite,n8n" />
 </p>
 
 ---
