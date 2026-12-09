@@ -1,21 +1,47 @@
-## Mikael Navarros
 
-Desenvolvedor em formação e Técnico em Redes de Computadores pelo **SESI/SENAI**. Tenho foco principal em **Java** (com experiência prática em Programação Orientada a Objetos e desenvolvimento aplicado à **Robótica** na FIRST Tech Challenge), além de conhecimentos em **Python**, criação de automações com **Inteligência Artificial** e fundamentos de infraestrutura de redes.
+# Mikael Navarros
 
-Atualmente sigo aprimorando minhas habilidades em desenvolvimento de software, automação e redes, buscando minha primeira oportunidade na área de TI.
+### Desenvolvedor de Software
 
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=flat&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&fs=1&to=mikaelrodriguesnavarros2%40gmail.com)
+Técnico em Redes de Computadores pelo **SESI/SENAI**, com experiência prática em desenvolvimento de software, Programação Orientada a Objetos e robótica na FIRST Tech Challenge (FTC).
 
-### Tecnologias
+Tenho conhecimentos em **Java e Python**, desenvolvimento de automações com Inteligência Artificial e integração de sistemas, além de fundamentos de infraestrutura de redes e bancos de dados.
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=coffeescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![Robótica](https://img.shields.io/badge/Robótica_FTC-FF6F00?style=flat&logo=android&logoColor=white)
-![Inteligência Artificial](https://img.shields.io/badge/Inteligência_Artificial-8A2BE2?style=flat&logo=probot&logoColor=white)
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat&logo=n8n&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-07405E?style=flat&logo=sqlite&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
-![Cisco](https://img.shields.io/badge/Redes_&_Cisco-1BA0D7?style=flat&logo=cisco&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-100000?style=flat&logo=github&logoColor=white)
-![VS Code](https://custom-icon-badges.demolab.com/badge/Visual_Studio_Code-0078D4?style=flat&logo=vsc&logoColor=white)
+Minha experiência também envolve desenvolvimento de projetos práticos, programação de sistemas embarcados, testes e resolução de problemas, sempre buscando transformar conhecimento técnico em soluções reais.
+
+---
+
+## Tecnologias
+
+### Desenvolvimento
+<p>
+  <img src="https://skillicons.dev/icons?i=java,python,html,css" />
+</p>
+
+### Banco de Dados
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,sqlite" />
+</p>
+
+### Automação e Inteligência Artificial
+<p>
+  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" />
+  <img src="https://img.shields.io/badge/Intelig%C3%AAncia%20Artificial-6C47C7?style=for-the-badge&logo=openai&logoColor=white" />
+</p>
+
+### Robótica e Ferramentas
+<p>
+  <img src="https://img.shields.io/badge/Rob%C3%B3tica-FTC-orange?style=for-the-badge" />
+  <img src="https://skillicons.dev/icons?i=vscode,git,github" />
+</p> 
+
+## Contato
+
+- **LinkedIn:** [linkedin.com/in/mikaelnavarros](https://www.linkedin.com/in/mikaelnavarros)
+- **E-mail:** [mikaelrodriguesnavarros2@gmail.com](mailto:mikaelrodriguesnavarros2@gmail.com)
+
+---
+
+<p align="center">
+  <i>Transformando conhecimento em soluções e ideias em tecnologia.</i>
+</p>
