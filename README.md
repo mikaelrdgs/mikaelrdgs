@@ -1,4 +1,4 @@
-## 👋 Olá, sou o Mikael!
+## Mikael Navarros
 
 Desenvolvedor em formação e Técnico em Redes de Computadores pelo **SESI/SENAI**. Tenho foco principal em **Java** (com experiência prática em Programação Orientada a Objetos e desenvolvimento aplicado à **Robótica** na FIRST Tech Challenge), além de conhecimentos em **Python**, criação de automações com **Inteligência Artificial** e fundamentos de infraestrutura de redes.
 
