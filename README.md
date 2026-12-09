@@ -21,11 +21,14 @@ Minha experiência também envolve desenvolvimento de projetos práticos, progra
 ### Back-end, automação e dados
 <p>
   <img src="https://skillicons.dev/icons?i=sqlite,postgres" />
+  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" />
 </p>
 
 ### Ferramentas e infraestrutura
 <p>
-  <img src="https://skillicons.dev/icons?i=cisco,github,vscode" />
+  <img src="https://skillicons.dev/icons?i=github,vscode" />
+  <img src="https://img.shields.io/badge/Cisco-049FD9?style=for-the-badge&logo=cisco&logoColor=white" />
+  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" />
 </p>
 
 ---
